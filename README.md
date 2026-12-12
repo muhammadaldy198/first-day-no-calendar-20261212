@@ -35,6 +35,8 @@ Licensed under the MIT License. See `LICENSE`. SPDX identifiers are in the produ
 
 The program needs no network and no extra packages; it writes exactly
 one line to `/output/entry.txt` so the sealed gate can measure it.
+It runs offline with the standard library alone and is repeatable:
+every run writes the same single line.
 
 Output (96 characters):
 
